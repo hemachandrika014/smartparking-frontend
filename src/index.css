@@ -1,0 +1,73 @@
+:root {
+  --text: #0e0c10;
+  --text-h: #0a0a0a;
+  --bg: #ffffff;
+
+  --navy: #0f172a;
+  --amber: #f59e0b;
+  --muted: #80806b;
+  --danger: #ef4444;
+
+  --border: #e5e7eb;
+
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+
+  --social-bg: rgba(244, 243, 236, 0.6);
+
+  --shadow: rgba(0,0,0,0.1) 0 10px 20px;
+  --shadow-lg: rgba(0,0,0,0.2) 0 20px 40px;
+
+  --transition: all 0.25s ease;
+
+  font: 20px/145% system-ui;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--navy);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--border);
+}
+
+.btn-amber {
+  background: var(--amber);
+  color: var(--navy);
+}
+
